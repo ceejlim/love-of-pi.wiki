@@ -1,5 +1,5 @@
-### Getting Started
+Getting Started
 
-### How To
+How To
 
-### FAQ
+FAQ
